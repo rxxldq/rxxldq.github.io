@@ -77,9 +77,9 @@ layout: null
       <button type="button" data-home-lang="zh" aria-pressed="true" lang="zh-CN">中文</button> <button type="button" data-home-lang="en" aria-pressed="false" lang="en">English</button>
     </nav>
 
-    <div class="home-theme-field">
-      <p class="home-intro" lang="zh-CN">个人小说、诗歌，原文自中文。</p>
-      <p class="home-intro home-intro-en" lang="en">Fiction and poetry, originally written in Chinese.</p>
+    <div class="home-theme-field home-theme-field--compact">
+      <p class="home-intro" lang="zh-CN">我主要写小说，也写诗。原文是中文。</p>
+      <p class="home-intro home-intro-en" lang="en">I write mostly fiction, and some poetry, originally in Chinese.</p>
     </div>
 
     <div class="home-resume" data-home-resume hidden>
@@ -87,19 +87,16 @@ layout: null
       <button type="button" data-home-resume-dismiss>忽略 / Dismiss</button>
     </div>
 
-    <section class="special-edition" aria-label="诗歌作品">
+    <section class="special-edition home-poetry-entry" aria-labelledby="poetry-entry-title">
+      <h2 class="home-entry-label" id="poetry-entry-title"><span class="home-label-zh" lang="zh-CN">开场 · 诗歌</span><span class="home-label-en" lang="en">An opening in poetry</span></h2>
       <div class="title-pair" id="work-middle-class-children">
         <a class="work-title" href="{{ '/middle-class-children.html' | relative_url }}" lang="zh-CN">中产阶级的孩子们三篇</a>
         <div class="english-title" lang="en"><a href="{{ '/middle-class-children-en.html' | relative_url }}">The Children of the Middle Class: A Poetry Triptych</a></div>
       </div>
     </section>
 
-    <div class="archive-translation-note">
-      <button class="translation-statement-trigger" type="button" data-translation-statement-open aria-haspopup="dialog" aria-controls="translation-statement-dialog">{{ site.data.translation_statement.button }}</button>
-    </div>
-
-    <section class="archive" aria-labelledby="archive-title">
-      <h2 id="archive-title" class="visually-hidden" lang="zh-CN">文章目录</h2>
+    <section class="archive" id="fiction" aria-labelledby="archive-title">
+      <h2 id="archive-title" class="home-fiction-title"><span class="home-label-zh" lang="zh-CN">小说</span><span class="home-label-en" lang="en">Fiction</span></h2>
       {% assign listed_pages = site.pages | where: 'listed', true %}
       {% assign grouped = listed_pages | group_by: 'year' | sort: 'name' | reverse %}
       {% for year in grouped %}
@@ -116,6 +113,9 @@ layout: null
       </section>
       {% endfor %}
     </section>
+    <div class="archive-translation-note">
+      <button class="translation-statement-trigger" type="button" data-translation-statement-open aria-haspopup="dialog" aria-controls="translation-statement-dialog">{{ site.data.translation_statement.button }}</button>
+    </div>
     <footer class="site-footer"><a class="site-footer-link-pair" href="{{ '/hall.html' | relative_url }}"><span lang="en">About the Author</span><span class="site-footer-label-zh" lang="zh-CN">关于作者</span></a> <a class="site-footer-link-pair" href="{{ '/privacy.html' | relative_url }}"><span lang="en">Privacy</span><span class="site-footer-label-zh" lang="zh-CN">隐私</span></a> <button class="site-footer-button" type="button" data-subscription-open aria-haspopup="dialog" aria-controls="subscription-dialog"><span lang="en">Subscribe</span><span class="site-footer-label-zh" lang="zh-CN">订阅</span></button> <a href="{{ '/feed.xml' | relative_url }}" lang="en">RSS</a> <a href="{{ '/feed-en.xml' | relative_url }}" lang="en">RSS (English)</a> <button class="site-footer-button theme-toggle" type="button" aria-pressed="false"><span lang="en">Dark</span><span class="site-footer-label-zh" lang="zh-CN">深色</span></button></footer>
   </main>
   {% include translation-statement.html %}

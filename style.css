@@ -1234,3 +1234,42 @@ main[tabindex="-1"]:focus { outline: none; }
   .translation-status,
   .edition-meta { break-inside: avoid; }
 }
+
+/* The poem opens the site; fiction is the main collection. */
+.home-page .site-header { margin-bottom: clamp(1.3rem, 4vw, 2.7rem); }
+.home-page .language-switch { margin-bottom: 0.85rem; }
+.home-page .home-theme-field--compact {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  min-height: 0;
+  margin: 0 0 1.4rem;
+}
+.home-page .home-theme-field--compact .home-intro {
+  color: var(--quiet);
+  font-size: 0.85rem;
+  line-height: 1.55;
+  letter-spacing: 0;
+  margin: 0;
+}
+.home-page .home-theme-field--compact .home-intro + .home-intro { margin-top: 0.18rem; }
+.home-page .home-poetry-entry { margin-bottom: 1.5rem; padding-block: 0.85rem 1.05rem; }
+.home-page .home-entry-label {
+  font-size: 0.76rem;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  color: var(--quiet);
+  margin: 0 0 0.45rem;
+}
+.home-page .home-fiction-title {
+  font-size: clamp(1.5rem, 4.7vw, 1.85rem);
+  font-weight: 400;
+  margin: 0 0 0.85rem;
+}
+html:not([data-home-lang="en"]) .home-page .home-label-en,
+html[data-home-lang="en"] .home-page .home-label-zh { display: none; }
+@media (max-width: 36rem) {
+  .home-page .site { padding-top: clamp(2.2rem, 7svh, 4.5rem); }
+  .home-page .site-header { margin-bottom: 0.85rem; }
+  .home-page .home-theme-field--compact::before { content: none; }
+}
