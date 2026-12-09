@@ -48,7 +48,14 @@ layout: null
   <script>
     (function () {
       try {
-        var d = document.documentElement, t = localStorage.getItem("rxxldq:theme:v1");
+        var d = document.documentElement, stored = null;
+        try { stored = localStorage.getItem("rxxldq:home-lang:v1"); } catch (_) {}
+        var languages = navigator.languages || [navigator.language];
+        var language = stored === "zh" || stored === "en" ? stored :
+          (typeof languages[0] === "string" && /^zh/i.test(languages[0]) ? "zh" : "en");
+        d.dataset.homeLang = language;
+        d.lang = language === "en" ? "en" : "zh-CN";
+        var t = localStorage.getItem("rxxldq:theme:v1");
         if (localStorage.getItem("rxxldq:text-size:v1") === "large") d.classList.add("text-large");
         if (t !== "light" && t !== "dark") return;
         d.dataset.theme = t;
@@ -63,11 +70,15 @@ layout: null
   <main class="site" id="main-content" tabindex="-1">
     <header class="site-header">
       <h1 lang="fr">L’imagination au pouvoir&nbsp;!</h1>
-      <p class="subtitle">让想象力夺权</p>
+      <p class="subtitle" lang="zh-CN">让想象力夺权</p>
     </header>
 
+    <nav class="language-switch" aria-label="语言 / Language">
+      <button type="button" data-home-lang="zh" aria-pressed="true" lang="zh-CN">中文</button> <button type="button" data-home-lang="en" aria-pressed="false" lang="en">English</button>
+    </nav>
+
     <div class="home-theme-field">
-      <p class="home-intro">个人小说、诗歌，原文自中文。</p>
+      <p class="home-intro" lang="zh-CN">个人小说、诗歌，原文自中文。</p>
       <p class="home-intro home-intro-en" lang="en">Fiction and poetry, originally written in Chinese.</p>
     </div>
 
@@ -78,7 +89,7 @@ layout: null
 
     <section class="special-edition" aria-label="诗歌作品">
       <div class="title-pair" id="work-middle-class-children">
-        <a class="work-title" href="{{ '/middle-class-children.html' | relative_url }}">中产阶级的孩子们三篇</a>
+        <a class="work-title" href="{{ '/middle-class-children.html' | relative_url }}" lang="zh-CN">中产阶级的孩子们三篇</a>
         <div class="english-title" lang="en"><a href="{{ '/middle-class-children-en.html' | relative_url }}">The Children of the Middle Class: A Poetry Triptych</a></div>
       </div>
     </section>
@@ -88,7 +99,7 @@ layout: null
     </div>
 
     <section class="archive" aria-labelledby="archive-title">
-      <h2 id="archive-title" class="visually-hidden">文章目录</h2>
+      <h2 id="archive-title" class="visually-hidden" lang="zh-CN">文章目录</h2>
       {% assign listed_pages = site.pages | where: 'listed', true %}
       {% assign grouped = listed_pages | group_by: 'year' | sort: 'name' | reverse %}
       {% for year in grouped %}
@@ -97,7 +108,7 @@ layout: null
           {% assign works = year.items | sort: 'order' %}
           {% for work in works %}
           <li class="title-pair" id="work-{{ work.url | remove: '/' | remove: '.html' }}">
-            <a class="work-title" href="{{ work.url | relative_url }}">{{ work.title }}</a>
+            <a class="work-title" href="{{ work.url | relative_url }}" lang="zh-CN">{{ work.title }}</a>
             <div class="english-title" lang="en">{% if work.english_url %}<a href="{{ work.english_url | relative_url }}">{{ work.english_title }}</a>{% else %}<span>{{ work.english_title }}</span>{% endif %}{% if work.translation_status %}<span class="translation-editing-status">{{ work.translation_status }}</span>{% endif %}</div>
           </li>
           {% endfor %}
@@ -111,5 +122,6 @@ layout: null
   {% include subscription-form.html %}
   <script src="{{ '/reading-tools.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
   <script src="{{ '/theme-settings.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+  <script src="{{ '/home-language.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 </body>
 </html>

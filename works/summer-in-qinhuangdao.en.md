@@ -1,7 +1,7 @@
 ---
 layout: article
 title: Summer in Qinhuangdao
-description: 'Park toilets and the shabby little buildings beside them do not attract much attention: gatehouses, reception rooms, some administration office.'
+description: 'Park toilets and the shabby little buildings beside them attract little attention: gatehouses, reception rooms, some administration office. When you see them, you are already at the door.'
 lang: en
 year: 2024
 permalink: /summer-in-qinhuangdao-en.html

@@ -32,6 +32,8 @@ jobs:
         run: python scripts/test_export_archive.py
       - name: Test same-language article navigation
         run: node scripts/test_reading_tools.js
+      - name: Test homepage language mode
+        run: node scripts/test_home_language.js
       - name: Test stable passage links
         run: node scripts/test_passage_links.js
       - name: Test private reader messages

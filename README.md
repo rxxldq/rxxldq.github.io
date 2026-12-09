@@ -66,6 +66,7 @@
 - 文章页的顶部阅读进度和文末上一篇／随机一篇／下一篇由 `reading-tools.js` 统一生成；顺序继续读取文章现有的 `year` 与 `order`，无需维护第二份目录。
 - 文章页顶部的“目录 / Index”直接返回首页相应的中英双语标题；使用网址锚点，不储存访问者的目录位置。“关于作者”仍返回首页顶部。
 - 修改篇章导航后运行 `node scripts/test_reading_tools.js`；测试会同时确认中文与英文链接不会跨语言。
+- 首页按访客系统首选语言默认显示中文或英文（`home-language.js`，首帧由 `index.html` 头部内联脚本预设），读者手动切换后记在 `rxxldq:home-lang:v1`；较大的标题常驻下划线。修改后运行 `node scripts/test_home_language.js`。
 - 英文文章网址后添加 `?proofread=1` 可进入隐藏校对模式：电脑端中英并列，手机端每段中文在上、英文在下，并显示段落编号。普通读者页面不出现校对入口；上一篇、随机一篇和下一篇会在英文文章之间保留校对模式。
 - 迁移旧页面时先逐段核对文字并逐项核对图片；确认新页面完整后删除旧框架和重复副本。固定网址优先保留为薄入口，但正文只维护一份。
 - 订阅以 `feed.xml` 为基础，由 Follow.it 处理邮箱与新文章推送，站内不保存订阅者邮箱。弹窗中的引文、按钮文字和 Follow.it 表单地址统一保存在 `_data/subscription.json`；版式与交互分别位于 `_includes/subscription-form.html`、`subscription-form.js` 和 `style.css`。

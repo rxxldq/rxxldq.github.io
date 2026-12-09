@@ -252,6 +252,50 @@ a:focus-visible { text-decoration-color: currentColor; }
   text-decoration: none;
 }
 
+html:not([data-home-lang="en"]) .home-page a.work-title,
+html[data-home-lang="en"] .home-page .english-title a {
+  text-decoration: underline;
+  text-decoration-color: var(--link-line);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+html[data-home-lang="en"] .home-page .title-pair {
+  display: flex;
+  flex-direction: column-reverse;
+}
+html[data-home-lang="en"] .home-page .english-title {
+  margin-top: 0;
+  color: var(--ink);
+  font-size: 1.08rem;
+}
+html[data-home-lang="en"] .home-page .work-title {
+  margin-top: 0.12rem;
+  color: var(--quiet);
+  font-size: 0.78rem;
+}
+html[data-home-lang="en"] .home-page .special-edition .work-title { margin-top: 0.25rem; }
+html[data-home-lang="en"] .home-page .home-intro-en {
+  order: -1;
+  margin-top: 0;
+  margin-bottom: 0.22rem;
+}
+
+.home-page .language-switch button {
+  display: inline-flex;
+  min-height: 24px;
+  align-items: center;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.home-page .language-switch [aria-pressed="true"] { color: var(--ink); }
+.home-page .language-switch button:hover,
+.home-page .language-switch button:focus-visible { text-decoration: underline; }
+
 .translation-editing-status {
   display: block;
   margin-top: 0.18rem;
@@ -994,7 +1038,8 @@ main[tabindex="-1"]:focus { outline: none; }
   .site-header h1 { max-width: 15ch; line-height: 1.08; }
   .subtitle { margin-top: 1.15rem; }
   .home-theme-field {
-    display: block;
+    display: flex;
+    flex-direction: column;
     position: relative;
     height: 66vh;
     height: clamp(24rem, 66svh, 35rem);

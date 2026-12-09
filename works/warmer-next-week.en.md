@@ -29,7 +29,7 @@ Now the only gaudy, bizarre thing left was the fifty-degree weather, and even th
 
 A few of Jc's friends were there. “Your dad's here,” he said.
 
-Jc remembered their fathers, several weightless men in suits and leather shoes drifting weightlessly over from China. The fathers of Chinese children. Talking and laughing with ease, fluent in English. Were Jc's father's shoes as shiny as theirs? Python skin or cordovan? There was a stolen pack of cigarettes in his pocket. He knew his friends had them too.
+Jc remembered their fathers, several weightless men in suits and leather shoes drifting weightlessly over from China. The fathers of Chinese children. Talking and laughing with ease, fluent in English. Were Jc's father's shoes as shiny as theirs? Python print or cordovan? There was a stolen pack of cigarettes in his pocket. He knew his friends had them too.
 
 “Let's go to the back hill,” K said.
 
