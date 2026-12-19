@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Finance models: valuation, merger and capital structure</title>
+  <meta name="description" content="Three interactive finance models with made-up numbers: a company valuation, a merger and a capital structure analysis.">
+  <meta property="og:title" content="Finance models: valuation, merger and capital structure">
+  <meta property="og:description" content="Three interactive finance models with made-up numbers: a company valuation, a merger and a capital structure analysis.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rxxldq.club/finance-models/">
+  <link rel="canonical" href="https://rxxldq.club/finance-models/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%224%22%20fill%3D%22%230b6e63%22%2F%3E%3Cpath%20d%3D%22M7%2023h4v-7H7zM14%2023h4V8h-4zM21%2023h4V13h-4z%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fsvg%3E">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./overview.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Three finance models you can change</h1>
+    <p class="lead">They began as Excel coursework. The web versions keep the main calculations and let you move the assumptions. All companies and numbers here are made up.</p>
+    <ul class="cases">
+      <li>
+        <div>
+          <h2>What is a share worth?</h2>
+          <p>A restaurant company valued from its future cash flows, then checked against similar companies. Based on coursework about Texas Roadhouse.</p>
+          <a class="go" href="./valuation/">Open the valuation model</a>
+        </div>
+        <div id="preview-valuation" class="preview draw"></div>
+      </li>
+      <li>
+        <div>
+          <h2>Does the deal help the buyer?</h2>
+          <p>One retailer buys another. The chart compares earnings per share for the buyer alone, in grey, and after the deal, in green. Based on coursework about Dollar General and Five Below.</p>
+          <a class="go" href="./merger/">Open the merger model</a>
+        </div>
+        <div id="preview-merger" class="preview draw"></div>
+      </li>
+      <li>
+        <div>
+          <h2>How much debt is right?</h2>
+          <p>Interest saves tax, but too much debt lowers the credit rating and adds risk. The model looks for the mix with the highest firm value, in $ millions. Based on coursework about Wesfarmers.</p>
+          <a class="go" href="./capital-structure/">Open the capital structure model</a>
+        </div>
+        <div id="preview-capital" class="preview draw"></div>
+      </li>
+    </ul>
+    <noscript><p>These models need JavaScript to run.</p></noscript>
+  </main>
+  <nav class="tabs" aria-label="Models">
+    <ul>
+      <li><a href="./" aria-current="page">Overview</a></li>
+      <li><a href="./valuation/">Valuation</a></li>
+      <li><a href="./merger/">Merger</a></li>
+      <li><a href="./capital-structure/">Capital structure</a></li>
+    </ul>
+  </nav>
+</body>
+</html>

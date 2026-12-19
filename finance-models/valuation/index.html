@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Valuation model: what is a share worth?</title>
+  <meta name="description" content="Change growth, margin and WACC to see a discounted cash flow value per share, compared with trading multiples.">
+  <meta property="og:title" content="Valuation model: what is a share worth?">
+  <meta property="og:description" content="Change growth, margin and WACC to see a discounted cash flow value per share, compared with trading multiples.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rxxldq.club/finance-models/valuation/">
+  <link rel="canonical" href="https://rxxldq.club/finance-models/valuation/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%224%22%20fill%3D%22%230b6e63%22%2F%3E%3Cpath%20d%3D%22M7%2023h4v-7H7zM14%2023h4V8h-4zM21%2023h4V13h-4z%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fsvg%3E">
+  <link rel="stylesheet" href="../style.css">
+  <script type="module" src="./page.js"></script>
+</head>
+<body>
+  <main>
+    <h1>What is a share worth?</h1>
+    <p class="lead">A made-up restaurant company, valued from five years of cash flow and compared with what similar companies trade at.</p>
+    <div class="model">
+      <section class="inputs" aria-labelledby="inputs-title">
+        <h2 id="inputs-title">Inputs</h2>
+        <p class="key"><span class="in">Blue</span> numbers are inputs you can change. Black numbers are fixed or calculated.</p>
+        <form id="inputs"></form>
+      </section>
+      <section class="answer" aria-label="Result" role="status" aria-atomic="true">
+        <p id="figure" class="figure"></p>
+        <p id="verdict"></p>
+      </section>
+      <section class="chart" aria-labelledby="chart-title">
+        <h2 id="chart-title">Value per share by method</h2>
+        <div id="football" class="draw"></div>
+      </section>
+    </div>
+    <div class="workings">
+      <section><h2>How much the answer moves</h2><div id="sensitivity"></div></section>
+      <section><h2>Cash flow forecast</h2><div id="cashflow"></div></section>
+      <div class="pair">
+        <section><h2>Value per share</h2><div id="bridge"></div></section>
+        <section><h2>A check on the long run</h2><p id="check"></p></section>
+      </div>
+      <section><h2>Fixed assumptions</h2><div id="fixed"></div></section>
+      <section class="note"><h2>About this version</h2><p>The coursework valued Texas Roadhouse in Excel. This page uses the same cash flow method with an invented company, so it says nothing about a real share price. Sales growth moves in equal steps to 5% in year 5, and cash flows are discounted from the end of each year. Cash flow after year 5 grows from the year 5 figure, including that year’s working capital inflow.</p></section>
+    </div>
+    <noscript><p>These models need JavaScript to run.</p></noscript>
+  </main>
+  <nav class="tabs" aria-label="Models">
+    <ul>
+      <li><a href="../">Overview</a></li>
+      <li><a href="../valuation/" aria-current="page">Valuation</a></li>
+      <li><a href="../merger/">Merger</a></li>
+      <li><a href="../capital-structure/">Capital structure</a></li>
+    </ul>
+  </nav>
+</body>
+</html>

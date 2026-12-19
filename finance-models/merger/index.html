@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Merger model: does the deal help the buyer?</title>
+  <meta name="description" content="Change the offer premium, payment mix and synergies to see whether a merger raises or lowers the buyer’s earnings per share.">
+  <meta property="og:title" content="Merger model: does the deal help the buyer?">
+  <meta property="og:description" content="Change the offer premium, payment mix and synergies to see whether a merger raises or lowers the buyer’s earnings per share.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rxxldq.club/finance-models/merger/">
+  <link rel="canonical" href="https://rxxldq.club/finance-models/merger/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%224%22%20fill%3D%22%230b6e63%22%2F%3E%3Cpath%20d%3D%22M7%2023h4v-7H7zM14%2023h4V8h-4zM21%2023h4V13h-4z%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fsvg%3E">
+  <link rel="stylesheet" href="../style.css">
+  <script type="module" src="./page.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Does the deal help the buyer?</h1>
+    <p class="lead">A made-up retailer buys a smaller one. The test is whether earnings per share (EPS) go up, called accretive, or down, called dilutive.</p>
+    <div class="model">
+      <section class="inputs" aria-labelledby="inputs-title">
+        <h2 id="inputs-title">Inputs</h2>
+        <p class="key"><span class="in">Blue</span> numbers are inputs you can change. Black numbers are fixed or calculated.</p>
+        <form id="inputs"></form>
+      </section>
+      <section class="answer" aria-label="Result" role="status" aria-atomic="true">
+        <p id="figure" class="figure"></p>
+        <p id="verdict"></p>
+      </section>
+      <section class="chart" aria-labelledby="chart-title">
+        <h2 id="chart-title">EPS for the buyer alone and after the deal</h2>
+        <p class="key">Grey is the buyer alone. Green is the combined company.</p>
+        <div id="eps" class="draw"></div>
+      </section>
+    </div>
+    <div class="workings">
+      <section><h2>Payment mix and synergies</h2><p id="heat-caption" class="key"></p><div id="heat" class="scroll"></div></section>
+      <section><h2>From net income to EPS</h2><div id="bridge"></div></section>
+      <section><h2>Paying for the deal</h2><div id="funding" class="pair"></div><p id="credit" style="margin-top:16px"></p></section>
+      <section><h2>Fixed assumptions</h2><div id="fixed"></div></section>
+      <section class="note"><h2>About this version</h2><p>The coursework modelled Dollar General buying Five Below, with full forecast statements and debt repayments. This page uses invented companies and keeps the EPS test and the deal funding. New debt stays constant, and synergies reach 35%, 70% and 100% of the full amount in years 1 to 3.</p></section>
+    </div>
+    <noscript><p>These models need JavaScript to run.</p></noscript>
+  </main>
+  <nav class="tabs" aria-label="Models">
+    <ul>
+      <li><a href="../">Overview</a></li>
+      <li><a href="../valuation/">Valuation</a></li>
+      <li><a href="../merger/" aria-current="page">Merger</a></li>
+      <li><a href="../capital-structure/">Capital structure</a></li>
+    </ul>
+  </nav>
+</body>
+</html>
